@@ -8,6 +8,8 @@ We would be using a Raspberry Pi Pico and a Bosch BMP280 sensor to measure press
 This is a small and powerful MCU that uses a common RP 2040 chip. It has a decent amount of onboard memory (2Mb) and a flexible power system which includes an onboard buck:boost that can accept between 1.8v and 5.5v (see the data sheet for full specs - ). The Pico accepts data from UART, SPI & I2C.
 
 The MCU is quick and competent but will require a particular language to be used in this instance, Circuit Python. This is the only down side as it is less capable that an Arduino for instance but is perfectly capable for our purposes.
+![](https://camo.githubusercontent.com/d8f5dd08106e9c2955be9221754bc5e2d2f6c473e11dcaa60b93c20d3083f27f/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303137342f313830302f70726f64756374732f50313034333530392d736d6f6c5f3130323478313032342e6a70673f763d31363136333938393234)
+
 
 ### BMP280 sensor
 
