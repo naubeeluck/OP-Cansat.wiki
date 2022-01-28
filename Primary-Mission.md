@@ -13,8 +13,12 @@ The MCU is quick and competent but will require a particular language to be used
 
 ### BMP280 sensor
 
-For the basic sensor we use the Bosch BMP280 which has been combined with some extra part to allow it to be easily interfaced with. The datasheet gives a bit more detail of ranges etc. We'll be using this for the primary mission (determining temperature and pressure), we can also use it to infer altitude as the sensor can use the local air pressure (QNH using Aerospace Q codes) as a way of determining height. This is a handy extra feature but needs some careful integration
+For the basic sensor we use the Bosch BMP280 which has been combined with some extra part to allow it to be easily interfaced with. The datasheet gives a bit more detail of ranges etc. We'll be using this for the primary mission (determining temperature and pressure), we can also use it to infer altitude as the sensor can use the local air pressure (QNH using Aerospace Q codes) as a way of determining height. This is a handy extra feature but needs some careful integration.
+
+![](https://camo.githubusercontent.com/25d4cac30923d45c98a6ae63e3be04e7bb15649b6319926f3906e366b20f4e86/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303137342f313830302f70726f64756374732f424d503238302d315f3130323478313032342e6a70673f763d31353431343334353731)
 
 #### RFM96W Lora transceiver
 
 The way we communicate between the CanSat and ourselves (the ground station) is with a low powered transmitter and receiver (transceiver) module that operates in the UHF (433Mhz) band. These LoRa (Long Range) spread spectrum devices are typically used for Internet of Things devices to communicate with each other. This makes them perfect for this job.  Ours is from Adafruit and has enough power for 2kM of range where there is a line of sight. They also have plenty of support for programming.
+
+![](https://camo.githubusercontent.com/f3d0550412ef11bec0a046a6532b1b1b02773d5a1b1c2d1793bbbd31aaa665e6/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303137342f313830302f70726f64756374732f333037335f3130323478313032342e6a70673f763d31343630393936393637)
