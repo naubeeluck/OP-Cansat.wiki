@@ -1,6 +1,6 @@
 The CanSat project can make use of just about any Micro controller (MCU). The UK Can Sat teaching guide in 2021 makes use of a Raspberry Pi Pico, an Adafruit LoRa transceiver and a BMP280 temperature, pressure and (inferred) altitude sensor.
 
-We would be using a Raspberry Pi Pico and a Bosch BMP280 sensor.
+We would be using a Raspberry Pi Pico and a Bosch BMP280 sensor to measure pressure, temperature and altitude. The Lora Modules RFM96W would be used as transmitter and receiver of this data.
 
 # **Basic Electronic Parts**
 **Raspberry Pi Pico**
