@@ -3,6 +3,7 @@ The Key Constraints of the project include:
 * Dimensions
 * Cost
 * Mission lifetime
+* Environment
 
 
 
