@@ -1,4 +1,4 @@
-We will need to be able to programme the Pico by using the USB cable. This connection will also be useful for later should we wish to transfer data using it. In order to do all of this a bit setup is required. The Esero guide does this best.  An extract of it is as shown below.# 
+We will need to be able to programme the Pico by using the USB cable. This connection will also be useful for later should we wish to transfer data using it. In order to do all of this a bit setup is required. The Esero guide does this best.  An extract of it is as shown below.
 
 # Install CircuitPython on the Pi Pico
 
@@ -32,3 +32,6 @@ For the CanSat primary mission we need to install the BMP280 sensor library and 
 
 5. The contents of your lib folder on your Pi Pico should now look as follows:
 
+## Pico pins
+
+![](https://cdn-learn.adafruit.com/assets/assets/000/099/339/original/raspberry_pi_Pico-R3-Pinout-narrow.png?1612915004)
