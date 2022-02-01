@@ -23,3 +23,5 @@ Before we leave this it is worth noting that this type of antenna is omnidirecti
 
 # Lessons learnt and research
 [Good guide to antenna selection](https://www.ahsystems.com/articles/antenna-selection.php)
+
+[Quarter wave vertical antenna](https://www.electronics-notes.com/articles/antennas-propagation/vertical-antennas/quarter-wave-vertical.php)
