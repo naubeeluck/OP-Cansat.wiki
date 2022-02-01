@@ -13,13 +13,26 @@ so re-arranging for wavelength we get:
 This gives us a wavelength of 69.24cm. We approximate this to the 70cm band, which is an amateur radio band in the UHF part of the spectrum.
 
 # Transmitter
+# Theory
 So, what kind of antenna do we need?
 
 The most basic is a 1/4 wave vertical antenna. Dividing the wavelength of 70cm by 4 gives us a basic antenna of length 173mm. Simply attaching a 173mm length of wire will give us a basis antenna. This is probably all that is needed for the CanSat.
 
 The 1/4 wave antenna is going to be are starting point for the transmitter. If we wanted to test the efficiency of the antenna we would need to get into the theory and practice of managing the Voltage Standing Wave Ratio and velocity factors. This is a bit of overkill for this exercise but is useful background knowledge to understand resonance and antenna systems.
 
-Before we leave this it is worth noting that this type of antenna is omnidirectional. It radiates equally in all directions perpendicular to the plane. The image below from Antenna Theory website gives us the idealised radiation pattern. Note that the orientation of the antenna, which is half of a half wave dipole i.e. a quarter wave is vertical. If the antenna is on its side then the pattern is rotated 90 degrees also.
+Before we leave this it is worth noting that this type of antenna is omnidirectional. It radiates equally in all directions perpendicular to the plane. The image below from [Antenna Theory](https://www.antenna-theory.com/antennas/monopole.php) website gives us the idealised radiation pattern. Note that the orientation of the antenna, which is half of a half wave dipole i.e. a quarter wave is vertical. If the antenna is on its side then the pattern is rotated 90 degrees also.
+
+![](https://www.antenna-theory.com/antennas/disturbedMonopole.jpg)
+
+# Testing
+
+# Receiver
+# Theory
+The receiver is going to be on the ground. The quarter wave antenna might just work.  But we also might want to have a bit of directivity and some way of improving the signal, or gain. For this a common type of antenna is called a Yagi, or Yagi-Uda, after the inventor(s). This antenna type has the ability to have forward gain and to help reject signals from other directions. They are commonly seen on roof tops as TV antennas. The UHF TV bands in the UK are quite close to the 70cm band in fact, so sizes are quite similar. The antenna is made up of a reflector at the rear, a driven element and one or more directors. The greater the number of directors the greater the gain (with diminishing returns) and also the increase in directivity. So for high gain antennas, you need to point the quite accurately to get the best out of them.
+
+A similar plot from the [Antenna Theory](https://www.antenna-theory.com/antennas/monopole.php) for the Yagi design is as below.
+
+
 
 # Lessons learnt and research
 [Good guide to antenna selection](https://www.ahsystems.com/articles/antenna-selection.php)
