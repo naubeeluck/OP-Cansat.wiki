@@ -2,7 +2,7 @@ The CanSat project can make use of just about any Micro controller (MCU). The UK
 
 We would be using a Raspberry Pi Pico and a Bosch BMP280 sensor to measure pressure, temperature and altitude. The Lora Modules RFM96W would be used as transmitter and receiver of this data.
 
-##  Basic Electronic Parts
+#  Basic Electronic Parts
 # Raspberry Pi Pico
 
 This is a small and powerful MCU that uses a common RP 2040 chip. It has a decent amount of onboard memory (2Mb) and a flexible power system which includes an onboard buck:boost that can accept between 1.8v and 5.5v (see the data sheet for full specs - ). The Pico accepts data from UART, SPI & I2C.
