@@ -1,4 +1,4 @@
-We will need to be able to programme the Pico by using the USB cable. This connection will also be useful for later should we wish to transfer data using it. In order to do all of this a bit setup is required. The Esero guide does this best.  An extract is.....
+We will need to be able to programme the Pico by using the USB cable. This connection will also be useful for later should we wish to transfer data using it. In order to do all of this a bit setup is required. The Esero guide does this best.  An extract of it is as shown below.# 
 
 # Install CircuitPython on the Pi Pico
 
