@@ -17,6 +17,13 @@ For the basic sensor we use the Bosch BMP280 which has been combined with some e
 
 ![](https://camo.githubusercontent.com/25d4cac30923d45c98a6ae63e3be04e7bb15649b6319926f3906e366b20f4e86/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303137342f313830302f70726f64756374732f424d503238302d315f3130323478313032342e6a70673f763d31353431343334353731)
 
+[Useful links for BMP280](https://m.youtube.com/watch?v=qVpNkrSvX6M)
+[Bmp280 Library](https://drive.google.com/file/d/1DcT4) 
+[Demo code](https://drive.google.com/file/d/1DgtT)
+[All Micropython codes for this playlist](https://drive.google.com/folderview?i)
+
+
+
 # RFM96W Lora transceiver
 
 The way we communicate between the CanSat and ourselves (the ground station) is with a low powered transmitter and receiver (transceiver) module that operates in the UHF (433MHz) band. It comes in several different frequencies but 433 MHz is the recommended frequency for the UK Cansat.  These LoRa (Long Range) spread spectrum devices are typically used for Internet of Things devices to communicate with each other. This makes them perfect for this job.  Ours is from Adafruit and has enough power for 2kM of range where there is a line of sight. They also have plenty of support for programming.
