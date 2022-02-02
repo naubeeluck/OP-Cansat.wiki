@@ -1,0 +1,1 @@
+Instead of using an SD card which will add weight, complexity and cost to the system, we would be [Writing files to the Pico](https://www.circuitbasics.com/writing-data-to-files-on-the-raspberry-pi/) in case telemetry fails. Thus, in the worst case scenario, the data can still be recovered upon recovery of the Cansat.
