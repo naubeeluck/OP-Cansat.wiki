@@ -31,9 +31,24 @@ The receiver is going to be on the ground. The quarter wave antenna might just w
 A similar plot from the [Antenna Theory](https://www.antenna-theory.com/antennas/monopole.php) for the Yagi design is as below.
 
 
+
+To calculate the antenna size we need the same information as before, namely the frequency at which we are going to operate i.e. 433MHz. So, to calculate the lengths of the reflector, driven and director elements we can use a [Simple Online Caluclator](https://www.rfwireless-world.com/calculators/3-element-Yagi-Antenna-Calculator.html) to do the sums for us. Note that there are many tweaks to the original design which alter boom lengths, driven element configuration to include matching systems and so these are approximations. As his is a receive only antenna we can largely ignore some aspects but we will cover these anyway.
+
+*** Matching and VSWR or SWR
+
+To get the most out of and antenna and to reduce any likely damage to a transmitter the antenna system needs to be resonant. If the system is not resonant then there are implications.  The general term for this is [Impedance matching](https://www.antenna-theory.com/tutorial/smith/smithchart5.php). It gets complicated very quickly but the simple rule of thumb is that transceivers are generally designed around 50 Ohm impedance (over the air TV systems are an obvious exemption to this as they are 75 Ohms). Our connectors, cables & antenna like to be at 50 Ohms. Anything outside of that and we start to introduce losses which we note as VWSR or SWR (depending on how you like to see it).
+
+Our connectors (in the case of the RFM96W are SMA type) are 50 Ohms. One less thing to worry about.
+Our coaxial cable is 50 Ohms. But a feature of coaxial cable is that it is unbalanced. You get a bonus that it is easy to manage but a minus with the unbalanced nature. the length of cable can affect the impedance though.
+Our antenna is 50 Ohms and resonant by design and balanced - Uh Oh! The cable is unbalanced but the antenna is balanced
+If we were to transmit directly into the unbalance system we would typically see some of the energy return back down the coaxial cable and result in RF not being where we need it. In poor systems that results in energy that can affect surrounding environment as noise, in really poor systems it can do strange things like turn off the TV or affect computer systems when powers are higher than what we are dealing with.
+
+To get the most out of a system there needs to be a matching network. There are many ways of doing this, however for a receive only antenna we can probably ignore this. If performance is not what you were expecting then consider adjusting the antenna design to include a matching network.
+
+
 # Testing
 Primary mission was tested using BMP280 and Lora transmitted on a breadboard.  Antenna used was a 16.4cm wire soldered to the LORA module.
-Lora receiver was connected to a second breadboard.  Antenna used was once again a 16.4cm wire soldered to the LORA module.
+Lora receiver was connected to a second breadboard.  Antenna used was once again a 16.4cm wire soldered to the LORA module.  Data received successfully indoors (tried 2 adjacent rooms and room across a corridor) and outdoors in direct line of sight for about 100m in school.  Need to test in open grounds.
 
 # Yagi Uda
 # Theory
@@ -46,9 +61,16 @@ We would attach it to a longer stick/insulator when using it.
 
 [Quarter wave vertical antenna](https://www.electronics-notes.com/articles/antennas-propagation/vertical-antennas/quarter-wave-vertical.php)
 
+[Example tape measure Yagi with PVC boom](http://theleggios.net/wb2hol/projects/rdf/tape_bm.htm)
+
+[How to strip a coaxial cable](http://www.aerialsandtv.com/knowledge/how-to-attach-wire-up-plugs-aerials-and-wall-plates)
+
+[How to connect SMA](https://www.youtube.com/watch?v=7EMxkrb4JD0)
+
 # Lessons learnt
 * Ensure that the wire antennas are both vertical.
 * Scratch the paint off the tape measure elements of the Yagi before soldering wire.
 * Watch 'How to connect an SMA connector to an RG174 cable'
 * Order SMA connectors with pins already soldered from RM0MT ebay
 * Buy a crimp tool if possible
+* Can use wago connectors to connect feedline to Yagi
