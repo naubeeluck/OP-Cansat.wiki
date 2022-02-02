@@ -54,4 +54,69 @@ As with writing to the CanSat MCU, we can do the same using the ground station M
 There are a couple of methods here. Data is written to the console (in Thonny for example) and it could be simply cut and paste into a text file to make a CSV file for example. Not recommended, but can get you out of a pickle.
 
 # What to do with the data
-.txt or .csv file can easily be handled in [Libre Office Calc](https://help.libreoffice.org/6.3/en-US/text/scalc/guide/csv_files.html) or other [spreadsheets](https://support.microsoft.com/en-us/office/import-or-export-text-txt-or-csv-files-5250ac4c-663c-47ce-937b-339e391393ba) like Excel. These guides should help you import that data to produce your o
+.txt or .csv file can easily be handled in [Libre Office Calc](https://help.libreoffice.org/6.3/en-US/text/scalc/guide/csv_files.html) or other [spreadsheets](https://support.microsoft.com/en-us/office/import-or-export-text-txt-or-csv-files-5250ac4c-663c-47ce-937b-339e391393ba) like Excel. These guides should help you import that data to produce your own dashboard.
+
+A more elegant solution is to 'pipe' the data into something else, like a dashboard or a graph. [Matplotlib](http://www.learningaboutelectronics.com/Articles/How-to-plot-a-graph-with-matplotlib-from-data-from-a-CSV-file-using-the-CSV-module-in-Python.php) might offer a solution for the curious, or a ready made dashboard solution is [Serial Studio](https://serial-studio.github.io/) could be just what you're after.
+
+![](https://serial-studio.github.io/assets/img/laptop-mockup.png)
+
+This method makes use of data as json objects. Luckily for us we can use the example below as the json data file then all we need to do is top and tail the sent data with the standard /* and */ for the application to know what constitutes the data frame. using our earlier example this could be /*CansatId,Temperature,Pressure*/
+
+An example JSON file for this could be as below, this frame also includes
+
+{
+    "frameEnd": "",
+    "frameStart": "",
+    "groups": [
+        {
+            "datasets": [
+                {
+                    "alarm": 0,
+                    "fft": false,
+                    "fftSamples": 1024,
+                    "graph": false,
+                    "led": false,
+                    "log": false,
+                    "max": 0,
+                    "min": 0,
+                    "title": "CanSat Id",
+                    "units": "C",
+                    "value": "%1",
+                    "widget": ""
+                },
+                {
+                    "alarm": 0,
+                    "fft": false,
+                    "fftSamples": 1024,
+                    "graph": true,
+                    "led": false,
+                    "log": false,
+                    "max": 0,
+                    "min": 0,
+                    "title": "Temperature",
+                    "units": "C",
+                    "value": "%2",
+                    "widget": ""
+                },
+                {
+                    "alarm": 0,
+                    "fft": false,
+                    "fftSamples": 1024,
+                    "graph": true,
+                    "led": false,
+                    "log": false,
+                    "max": 0,
+                    "min": 0,
+                    "title": "Pressure",
+                    "units": "HPa",
+                    "value": "%3",
+                    "widget": ""
+                }
+            ],
+            "title": "New Group",
+            "widget": ""
+        }
+    ],
+    "separator": "",
+    "title": "CanSat Example"
+}
