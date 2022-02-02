@@ -1,6 +1,6 @@
 The Lora module is not provided with an antenna.  So a 17.3cm or 16.4cm (0.95 velocity factor applied) can be soldered to the ANT pi (especially useful when prototyping) or an SMA connected for connection to  a larger gain antenna such as a Yagi Uda.
 
-# Calculation of antenna length
+# Calculation of wavelength
 The RFM96W works on the 70cm bandwidth, that's 433Mhz. So to get the wavelength we need to do a bit of Maths. The equation we need is:
 
 v=f\lambda 
@@ -24,8 +24,6 @@ Before we leave this it is worth noting that this type of antenna is omnidirecti
 
 ![](https://www.antenna-theory.com/antennas/disturbedMonopole.jpg)
 
-# Testing
-
 # Receiver
 # Theory
 The receiver is going to be on the ground. The quarter wave antenna might just work.  But we also might want to have a bit of directivity and some way of improving the signal, or gain. For this a common type of antenna is called a Yagi, or Yagi-Uda, after the inventor(s). This antenna type has the ability to have forward gain and to help reject signals from other directions. They are commonly seen on roof tops as TV antennas. The UHF TV bands in the UK are quite close to the 70cm band in fact, so sizes are quite similar. The antenna is made up of a reflector at the rear, a driven element and one or more directors. The greater the number of directors the greater the gain (with diminishing returns) and also the increase in directivity. So for high gain antennas, you need to point the quite accurately to get the best out of them.
@@ -33,8 +31,24 @@ The receiver is going to be on the ground. The quarter wave antenna might just w
 A similar plot from the [Antenna Theory](https://www.antenna-theory.com/antennas/monopole.php) for the Yagi design is as below.
 
 
+# Testing
+Primary mission was tested using BMP280 and Lora transmitted on a breadboard.  Antenna used was a 16.4cm wire soldered to the LORA module.
+Lora receiver was connected to a second breadboard.  Antenna used was once again a 16.4cm wire soldered to the LORA module.
 
-# Lessons learnt and research
+# Yagi Uda
+# Theory
+# Testing
+A simple Yagi was built using 3 elements made of cut lengths of an old tape measure.  The distance between them was calculated using this [calculator](). We used a piece of scrap timber for the boom.  Once constructed, the Yagi seemed so small but this was expected as per the theory.
+We would attach it to a longer stick/insulator when using it.
+
+# Research
 [Good guide to antenna selection](https://www.ahsystems.com/articles/antenna-selection.php)
 
 [Quarter wave vertical antenna](https://www.electronics-notes.com/articles/antennas-propagation/vertical-antennas/quarter-wave-vertical.php)
+
+# Lessons learnt
+* Ensure that the wire antennas are both vertical.
+* Scratch the paint off the tape measure elements of the Yagi before soldering wire.
+* Watch 'How to connect an SMA connector to an RG174 cable'
+* Order SMA connectors with pins already soldered from RM0MT ebay
+* Buy a crimp tool if possible
